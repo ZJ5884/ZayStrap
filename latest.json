@@ -1,0 +1,13 @@
+{
+ "version": "1.1.8",
+ "notes": "## ZayStrap 1.1.8\n\n- Export FastFlags from the profile editor (General or Custom FastFlags tab): save or copy just the profile's custom flags, or every flag Roblox gets with that profile\n- The profile editor now scrolls, so Save stays on screen on 1080p displays\n- Keystroke overlay remembers its position even when it was hidden\n- Tool settings (overlay, dock, macros, clicker) are saved safely and can no longer be wiped when two ZayStrap windows save at once\n",
+ "files": {
+  "ZayStrap.exe": "ZayStrap 1.1.8-e8402a98.exe",
+  "Code Redeemer.exe": "Code Redeemer 1.1.8-1171878a.exe"
+ },
+ "sha256": {
+  "ZayStrap.exe": "e8402a984b68d08ff4d987be9cfad8355bc3db570bfce1c1d9ac8ac2614de8c5",
+  "Code Redeemer.exe": "1171878a5908970a2c0eb542267d3377f0e87ed8b3abb95afda7c0edc0a8368b"
+ },
+ "published": 1797569108
+}
