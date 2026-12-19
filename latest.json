@@ -1,13 +1,13 @@
 {
- "version": "1.1.8",
- "notes": "## ZayStrap 1.1.8\n\n- Export FastFlags from the profile editor (General or Custom FastFlags tab): save or copy just the profile's custom flags, or every flag Roblox gets with that profile\n- The profile editor now scrolls, so Save stays on screen on 1080p displays\n- Keystroke overlay remembers its position even when it was hidden\n- Tool settings (overlay, dock, macros, clicker) are saved safely and can no longer be wiped when two ZayStrap windows save at once\n",
+ "version": "1.1.10",
+ "notes": "## ZayStrap 1.1.10\n\n**New**\n- Pin tools to the title bar: drag a tool from the Tools menu onto the title bar (or right-click it). Drag icons to reorder, or off the bar to unpin\n- Game notes: open any game's details and use My notes - they save as you type\n- Join by username on the Friends page\n- Robux Spending: totals and every purchase, per account (Spending button on a saved account)\n- Playtime Chart: hours per day and per week, with your top games (Chart next to Playtime in the Library)\n- Friends Activity: what your friends played and for how long (Activity on the Friends page)\n- Roblox Folders (ZayStrap page): open Roblox's and ZayStrap's folders, see their sizes, clear logs and caches\n- Import FastFlags from a file or your clipboard\n- Backups now include notes, macros, tool settings, colours and game notes\n\n**Changed**\n- Tools menu trimmed to the actual tools, with icons; the Tool Dock is gone\n- Mods and custom fonts removed (Roblox's rules don't allow replacing client files) - any applied before are undone on your next launch. The Mods page is now Compatibility\n- Smaller download (about 17 MB instead of 28 MB) and faster startup\n\n**From 1.1.9**\n- Game names and private links are looked up in the background (fewer freezes)\n- The close-Roblox hotkey needs a second press\n- Notifications say whenever Roblox closes unexpectedly or ZayStrap closes it\n",
  "files": {
-  "ZayStrap.exe": "ZayStrap 1.1.8-e8402a98.exe",
+  "ZayStrap.exe": "ZayStrap 1.1.10-1b68a5d5.exe",
   "Code Redeemer.exe": "Code Redeemer 1.1.8-1171878a.exe"
  },
  "sha256": {
-  "ZayStrap.exe": "e8402a984b68d08ff4d987be9cfad8355bc3db570bfce1c1d9ac8ac2614de8c5",
+  "ZayStrap.exe": "1b68a5d54207f71be3f9b09076f589d33155877cad43ef71322e599aa1e5405d",
   "Code Redeemer.exe": "1171878a5908970a2c0eb542267d3377f0e87ed8b3abb95afda7c0edc0a8368b"
  },
- "published": 1797569108
+ "published": 1797679348
 }
