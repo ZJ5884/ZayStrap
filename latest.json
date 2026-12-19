@@ -1,11 +1,11 @@
 {
- "version": "1.1.11",
- "notes": "## ZayStrap 1.1.11\n\n**New**\n- Code Redeemer is built into ZayStrap.exe - no separate download, and it opens instantly from Tools. Your saved games and codes come along\n- Little pop-up messages in the corner for things like saving, pinning and copying links\n- Undo after removing a profile, account, favourite, private server, integration, note or history entry\n- Friendlier empty pages (Library, Friends, accounts, private servers, notifications)\n- Loading placeholders in game details, the server browser and Robux Spending\n- Welcome tour for new installs (see it again from About)\n- What's new shows as a number on About instead of a popup when ZayStrap opens\n- Right-click the sidebar to hide a page or bring hidden pages back; sidebar settings moved to the ZayStrap page\n\n**Fixed**\n- Popups and tool windows no longer open in the top-left corner of the screen\n",
+ "version": "1.1.12",
+ "notes": "## ZayStrap 1.1.12\n\n**Fewer antivirus false alarms**\n- No more hidden PowerShell or command-line tools in the background: shortcuts, the Roblox signature check, copying links and finding Roblox now use Windows directly\n- The Windows compatibility settings are only touched when you've turned one on\n- ZayStrap.exe now shows its name, version and description in Properties > Details\n\nIf Windows Security still flags ZayStrap, restore it from Protection history - it's a false alarm on unsigned apps.\n",
  "files": {
-  "ZayStrap.exe": "ZayStrap 1.1.11-99e55185.exe"
+  "ZayStrap.exe": "ZayStrap 1.1.12-7f54634f.exe"
  },
  "sha256": {
-  "ZayStrap.exe": "99e55185249fb9d4d038a39c6238abc12a60799060e3fe57d5fc4953cc4aaee8"
+  "ZayStrap.exe": "7f54634f7a42a9b35b71ef59fb5055b57bcc886cf4377d6257d28f94b5263637"
  },
- "published": 1797680908
+ "published": 1797717240
 }
