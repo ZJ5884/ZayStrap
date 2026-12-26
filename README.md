@@ -1,6 +1,6 @@
 # ZayStrap updates
 
-This branch holds the newest ZayStrap build (1.1.17). ZayStrap checks it automatically.
+This branch holds the newest ZayStrap build (1.1.18). ZayStrap checks it automatically.
 
 ## [Download ZayStrap.exe](https://github.com/ZJ5884/ZayStrap/raw/updates/ZayStrap.exe)
 

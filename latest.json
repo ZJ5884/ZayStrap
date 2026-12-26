@@ -1,11 +1,11 @@
 {
- "version": "1.1.17",
- "notes": "## ZayStrap 1.1.17\n\n- **Code Redeemer finds codes:** Find online checks code sites for your game, and From screenshot reads codes out of a picture\n- Code Redeemer's F6, F7 and F8 keys, game list and code entering work again when it's opened from ZayStrap\n- No more false \"Roblox is having problems: Unknown\" warnings\n- What's new shows only the latest changes, with older versions behind a button\n\n**Updating from 1.1.12 or older?** You need a key now. Ask Zay for yours before you update. Each key works on one PC.\n",
+ "version": "1.1.18",
+ "notes": "## ZayStrap 1.1.18\n\n- **Opens about 3 times faster**, and pages open quicker too\n- Uses less memory while you play or have it minimized, and does far less in the background\n- Long descriptions no longer get cut off at the right edge\n- Your key is now checked every time ZayStrap or Code Redeemer opens, and now and then while it's open. Without internet it keeps working for 7 days\n\n**Updating from 1.1.12 or older?** You need a key now. Ask Zay for yours before you update. Each key works on one PC.\n",
  "files": {
-  "ZayStrap.exe": "ZayStrap 1.1.17-562fd9fa.exe"
+  "ZayStrap.exe": "ZayStrap 1.1.18-c558f678.exe"
  },
  "sha256": {
-  "ZayStrap.exe": "562fd9fa9ad6b81cb74773622c39afb0ed5f93212c7b243884a35ee3ee97a5a3"
+  "ZayStrap.exe": "c558f6784249c92ebe8f64c0ec9a437fedb0d155175117bd031afb30fa600346"
  },
- "published": 1798272223
+ "published": 1798283716
 }
