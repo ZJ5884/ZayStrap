@@ -1,11 +1,11 @@
 {
- "version": "1.1.18",
- "notes": "## ZayStrap 1.1.18\n\n- **Opens about 3 times faster**, and pages open quicker too\n- Uses less memory while you play or have it minimized, and does far less in the background\n- Long descriptions no longer get cut off at the right edge\n- Your key is now checked every time ZayStrap or Code Redeemer opens, and now and then while it's open. Without internet it keeps working for 7 days\n\n**Updating from 1.1.12 or older?** You need a key now. Ask Zay for yours before you update. Each key works on one PC.\n",
+ "version": "1.1.19",
+ "notes": "## ZayStrap 1.1.19\n\n- Picking **Vulkan** as a profile's Graphics API now warns you: it can freeze Roblox when you tab in and out. Direct3D 11 is the safe choice\n- Frozen already? Press F11 twice\n\n**Updating from 1.1.12 or older?** You need a key now. Ask Zay for yours before you update. Each key works on one PC.\n",
  "files": {
-  "ZayStrap.exe": "ZayStrap 1.1.18-c558f678.exe"
+  "ZayStrap.exe": "ZayStrap 1.1.19-f1785908.exe"
  },
  "sha256": {
-  "ZayStrap.exe": "c558f6784249c92ebe8f64c0ec9a437fedb0d155175117bd031afb30fa600346"
+  "ZayStrap.exe": "f17859080fbfcaec6e44c9077374732ade4c1b0a89531d884a62441624f7843c"
  },
- "published": 1798283716
+ "published": 1798538378
 }
